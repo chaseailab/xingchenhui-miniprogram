@@ -1,0 +1,72 @@
+.head {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+}
+
+.head-emoji {
+  font-size: 64rpx;
+}
+
+.head-title {
+  font-size: 30rpx;
+  font-weight: 700;
+  margin-bottom: 6rpx;
+}
+
+.form {
+  margin-top: 24rpx;
+}
+
+.field {
+  padding: 18rpx 0;
+  border-bottom: 1rpx solid #eef0f6;
+}
+
+.field:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-size: 26rpx;
+  font-weight: 600;
+  margin-bottom: 12rpx;
+}
+
+.input {
+  background: #f7f8fc;
+  border-radius: 14rpx;
+  padding: 20rpx 22rpx;
+  font-size: 28rpx;
+}
+
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 28rpx;
+}
+
+.step-btn {
+  width: 64rpx;
+  height: 64rpx;
+  line-height: 64rpx;
+  text-align: center;
+  background: #0b1026;
+  color: #ffd873;
+  border-radius: 50%;
+  font-size: 34rpx;
+}
+
+.step-num {
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.submit {
+  margin-top: 36rpx;
+}
+
+.agree {
+  text-align: center;
+  margin-top: 20rpx;
+}

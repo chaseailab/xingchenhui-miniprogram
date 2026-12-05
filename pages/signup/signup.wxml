@@ -1,0 +1,35 @@
+<view class="container" wx:if="{{act}}">
+  <view class="card head">
+    <view class="head-emoji">{{act.emoji}}</view>
+    <view>
+      <view class="head-title">{{act.title}}</view>
+      <view class="muted">{{act.dateText}} · {{act.timeText}}</view>
+    </view>
+  </view>
+
+  <view class="card form">
+    <view class="field">
+      <view class="label">姓名 / 昵称 *</view>
+      <input class="input" placeholder="群主怎么称呼你" value="{{name}}" data-field="name" bindinput="onInput" />
+    </view>
+    <view class="field">
+      <view class="label">微信号或手机号 *</view>
+      <input class="input" placeholder="群主靠它私信你、拉你进群" value="{{contact}}" data-field="contact" bindinput="onInput" />
+    </view>
+    <view class="field">
+      <view class="label">报名人数</view>
+      <view class="stepper">
+        <view class="step-btn" data-delta="-1" bindtap="onCountChange">−</view>
+        <view class="step-num">{{count}} 人</view>
+        <view class="step-btn" data-delta="1" bindtap="onCountChange">＋</view>
+      </view>
+    </view>
+    <view class="field">
+      <view class="label">备注（可选）</view>
+      <input class="input" placeholder="如：第一次来 / 带朋友 / 需要借装备" value="{{note}}" data-field="note" bindinput="onInput" />
+    </view>
+  </view>
+
+  <button class="btn-primary submit" bindtap="submit">确认报名</button>
+  <view class="muted agree">提交即表示同意群主通过上述联系方式与你联系。</view>
+</view>
