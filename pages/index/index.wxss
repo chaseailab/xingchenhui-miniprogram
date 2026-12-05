@@ -1,0 +1,138 @@
+.hero {
+  background: linear-gradient(160deg, #131c42, #0b1026 70%);
+  color: #ffffff;
+  padding: 56rpx 40rpx 48rpx;
+  text-align: center;
+}
+
+.hero-stars {
+  color: #ffd873;
+  font-size: 26rpx;
+  letter-spacing: 16rpx;
+}
+
+.hero-title {
+  font-size: 56rpx;
+  font-weight: 700;
+  letter-spacing: 10rpx;
+  margin-top: 14rpx;
+}
+
+.hero-slogan {
+  color: #ffd873;
+  font-size: 28rpx;
+  letter-spacing: 6rpx;
+  margin-top: 12rpx;
+}
+
+.hero-sub {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 24rpx;
+  margin-top: 14rpx;
+}
+
+.cats {
+  white-space: nowrap;
+  padding: 24rpx 24rpx 4rpx;
+  box-sizing: border-box;
+}
+
+.cat {
+  display: inline-block;
+  background: #ffffff;
+  border: 1rpx solid #e2e4ee;
+  color: #4a4f66;
+  border-radius: 999rpx;
+  padding: 12rpx 30rpx;
+  margin-right: 16rpx;
+  font-size: 26rpx;
+}
+
+.cat-on {
+  background: #0b1026;
+  border-color: #0b1026;
+  color: #ffd873;
+  font-weight: 600;
+}
+
+.act {
+  padding: 0;
+  overflow: hidden;
+  margin-bottom: 24rpx;
+}
+
+.act-cover {
+  height: 220rpx;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.act-emoji {
+  font-size: 92rpx;
+}
+
+.act-badge {
+  position: absolute;
+  left: 24rpx;
+  top: 24rpx;
+  background: rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+  font-size: 22rpx;
+  padding: 6rpx 18rpx;
+  border-radius: 999rpx;
+}
+
+.act-full {
+  position: absolute;
+  right: 24rpx;
+  top: 24rpx;
+  background: #d64545;
+  color: #ffffff;
+  font-size: 22rpx;
+  padding: 6rpx 18rpx;
+  border-radius: 999rpx;
+}
+
+.act-body {
+  padding: 24rpx 28rpx 28rpx;
+}
+
+.act-title {
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.act-line {
+  color: #4a4f66;
+  font-size: 26rpx;
+  margin-top: 10rpx;
+}
+
+.act-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18rpx;
+}
+
+.act-price {
+  color: #b05e2b;
+  font-size: 25rpx;
+  font-weight: 600;
+}
+
+.act-left {
+  color: #2e7d5b;
+  font-size: 24rpx;
+}
+
+.act-none {
+  color: #d64545;
+}
+
+.empty {
+  text-align: center;
+  padding: 60rpx 0;
+}

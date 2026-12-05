@@ -1,0 +1,32 @@
+<view class="hero">
+  <view class="hero-stars">✦ ✧ ✦</view>
+  <view class="hero-title">星辰汇</view>
+  <view class="hero-slogan">星辰为引，同道并进</view>
+  <view class="hero-sub">深圳线下活动社群 · 每天都有局</view>
+</view>
+
+<scroll-view class="cats" scroll-x="true" show-scrollbar="false">
+  <view class="cat {{currentCat === item ? 'cat-on' : ''}}" wx:for="{{categories}}" wx:key="*this" data-cat="{{item}}" bindtap="onPickCat">{{item}}</view>
+</scroll-view>
+
+<view class="container">
+  <view class="act card" wx:for="{{list}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+    <view class="act-cover" style="background: {{item.gradient}}">
+      <text class="act-emoji">{{item.emoji}}</text>
+      <text class="act-badge">{{item.dateText}}</text>
+      <text class="act-full" wx:if="{{item.full}}">已满员</text>
+    </view>
+    <view class="act-body">
+      <view class="act-title">{{item.title}}</view>
+      <view class="act-line">🕒 {{item.timeText}}</view>
+      <view class="act-line">📍 {{item.location}}</view>
+      <view class="act-foot">
+        <text class="act-price">{{item.priceText}}</text>
+        <text class="act-left" wx:if="{{!item.full}}">已报 {{item.joined}}/{{item.capacity}} · 余 {{item.left}}</text>
+        <text class="act-left act-none" wx:else>名额已满</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="muted empty" wx:if="{{list.length === 0}}">这个分类暂时没有活动，看看其他局吧。</view>
+</view>
