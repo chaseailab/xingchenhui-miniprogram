@@ -1,0 +1,28 @@
+<view class="container">
+  <view class="sec-t">我报名的活动</view>
+
+  <view class="card item" wx:for="{{signups}}" wx:key="id">
+    <view class="item-title">{{item.activityTitle}}</view>
+    <view class="muted item-line">{{item.dateText}} · {{item.timeText}}</view>
+    <view class="muted item-line">{{item.name}} · {{item.count}} 人 · {{item.contact}}</view>
+    <view class="item-foot">
+      <text class="muted">{{item.createdAt}}</text>
+      <text class="cancel" data-id="{{item.id}}" bindtap="cancel">取消报名</text>
+    </view>
+  </view>
+
+  <view class="card emptybox" wx:if="{{signups.length === 0}}">
+    <view class="empty-emoji">🌌</view>
+    <view>还没有报名记录</view>
+    <view class="muted empty-sub">每天都有局，去挑一场吧</view>
+    <button class="btn-primary empty-btn" bindtap="goHome">去看活动</button>
+  </view>
+
+  <view class="sec-t about-t">关于星辰汇</view>
+  <view class="card about">
+    <view class="about-logo">✦ 星辰汇 ✦</view>
+    <view class="about-slogan">星辰为引，同道并进</view>
+    <view class="about-desc">深圳线下活动社群：徒步、露营、骑行、自驾、微醺、饭局、匹克球、AI 交流、副业对接。发起人商易相信：每个人都是一颗星，把对的人聚在一起，就能做成对的事。</view>
+    <button class="btn-ghost contact" bindtap="copyWechat">复制群主微信：{{ownerWechat}}</button>
+  </view>
+</view>

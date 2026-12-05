@@ -1,0 +1,81 @@
+.sec-t {
+  font-size: 32rpx;
+  font-weight: 700;
+  margin: 8rpx 4rpx 20rpx;
+}
+
+.item {
+  margin-bottom: 20rpx;
+}
+
+.item-title {
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.item-line {
+  margin-top: 8rpx;
+}
+
+.item-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16rpx;
+  border-top: 1rpx solid #eef0f6;
+  padding-top: 16rpx;
+}
+
+.cancel {
+  color: #d64545;
+  font-size: 26rpx;
+}
+
+.emptybox {
+  text-align: center;
+  padding: 56rpx 28rpx;
+}
+
+.empty-emoji {
+  font-size: 72rpx;
+  margin-bottom: 16rpx;
+}
+
+.empty-sub {
+  margin-top: 10rpx;
+}
+
+.empty-btn {
+  margin-top: 28rpx;
+}
+
+.about-t {
+  margin-top: 44rpx;
+}
+
+.about {
+  text-align: center;
+}
+
+.about-logo {
+  font-size: 32rpx;
+  font-weight: 700;
+  letter-spacing: 4rpx;
+}
+
+.about-slogan {
+  color: #b8862b;
+  margin-top: 10rpx;
+  letter-spacing: 4rpx;
+}
+
+.about-desc {
+  text-align: left;
+  line-height: 1.7;
+  color: #333850;
+  margin-top: 20rpx;
+}
+
+.contact {
+  margin-top: 26rpx;
+}
