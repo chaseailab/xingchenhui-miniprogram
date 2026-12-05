@@ -1,0 +1,29 @@
+<block wx:if="{{act}}">
+  <view class="cover" style="background: {{act.gradient}}">
+    <text class="cover-emoji">{{act.emoji}}</text>
+  </view>
+
+  <view class="container">
+    <view class="card">
+      <view class="title">{{act.title}}</view>
+      <view class="row">🗓 时间<text class="row-v">{{act.dateText}} · {{act.timeText}}</text></view>
+      <view class="row">📍 地点<text class="row-v">{{act.location}}</text></view>
+      <view class="row">💰 费用<text class="row-v">{{act.priceText}}</text></view>
+      <view class="row">👥 名额<text class="row-v">已报 {{act.joined}}/{{act.capacity}}<text wx:if="{{!act.full}}"> · 还剩 {{act.left}} 个</text><text class="full" wx:else> · 已满员</text></text></view>
+    </view>
+
+    <view class="card block">
+      <view class="block-t">活动介绍</view>
+      <view class="desc">{{act.desc}}</view>
+    </view>
+
+    <view class="card block">
+      <view class="block-t">本局亮点</view>
+      <view class="hl" wx:for="{{act.highlights}}" wx:key="*this">✦ {{item}}</view>
+    </view>
+
+    <view class="tip muted">报名成功后，群主会通过你留的联系方式私信你，发送集合定位并拉你进当期活动群。</view>
+
+    <button class="btn-primary cta" disabled="{{act.full}}" bindtap="goSignup">{{act.full ? '本场已满员' : '立即报名'}}</button>
+  </view>
+</block>
